@@ -408,6 +408,8 @@ mypointcub2 = [
 
 inf = 30
 
+ym, xm = 0,0
+
 while True:
    img = np.ones((890,1500,3),np.uint8)
    img [: , :] = 255
